@@ -1,8 +1,8 @@
 {
-  "version": "0.13.41",
-  "releaseNotes": "Local AI\n- Use smaller context for short emails while preserving room for longer threads.\n- Keep the local model available for 30 minutes after summaries and booking extraction.\n- Show clearer connection and processing progress and prevent duplicate summary requests.\n- Flag incomplete summaries and reject booking extraction that reaches its output limit.\n- Add local timing diagnostics without recording guest email content.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.41",
+  "version": "0.13.42",
+  "releaseNotes": "Bookings and rooms\n- Remove exclusive room booking; guest stays now share rooms according to bed capacity. Older exclusivity flags no longer block sharing, while conference reservations remain protected.\n- Keep main-room schedule dates in sync when changing inquiry dates and assigning rooms.\n- Keep monthly guest counts correct when guests move rooms during a stay.\n\nCalendar and notes\n- Open conference and meeting overviews from monthly and weekly events.\n- Delete non-repeating notes immediately without asking which dates to delete.\n\nConference participants\n- Search existing contacts by name, email or phone when adding participants, and retain the selected contact link.\n- Remove the duplicate room selector below remarks.\n\nEmail booking import\n- Show completed booking forms inside quoted replies automatically and allow importing their answers without a special introductory phrase.\n- Preserve the guest's sender details and prefer newer answers over older quoted history.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.42",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.41/GuestBooking-source-0.13.41.zip",
-  "publishedAt": "2026-11-28T13:51:06.907Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.42/GuestBooking-source-0.13.42.zip",
+  "publishedAt": "2026-11-28T13:58:05.427Z"
 }
