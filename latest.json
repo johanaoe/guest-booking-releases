@@ -1,8 +1,8 @@
 {
-  "version": "0.13.44",
-  "releaseNotes": "## Guest inbox\n- Make email attachments easier to find and download.\n- Allow users with booking access to move matching inquiries to deleted bookings while keeping the email.\n\n## Conference families\n- Keep family selection usable on smaller screens.\n- Improve navigation after saving or ungrouping a family.\n- Avoid unnecessary room-capacity checks when updating travel details without changing stay dates.\n\n## Booking calendar\n- Show more bookings in busy room cells and open additional bookings from the overflow list.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.44",
+  "version": "0.13.45",
+  "releaseNotes": "## Staff planning\n- Open the yearly staff overview directly from the Staff planning menu, with a link to searchable Interested and Confirmed lists across all years.\n- Use a clearer staff form with contact search, a two-column layout, visible status choices and a sticky save bar.\n- Find existing staff and volunteers by name, email or phone and reuse their saved contact details.\n- Keep month selection as the default planning method, with no months preselected on new plans. Optionally enter exact tentative dates, including ranges across years.\n- Require explicit dates when confirming a plan so next year's plans do not accidentally move into the current year.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.45",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.44/GuestBooking-source-0.13.44.zip",
-  "publishedAt": "2026-11-30T10:17:58.437Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.45/GuestBooking-source-0.13.45.zip",
+  "publishedAt": "2026-11-30T11:28:26.023Z"
 }
