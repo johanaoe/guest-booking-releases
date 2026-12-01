@@ -1,8 +1,8 @@
 {
-  "version": "0.13.45",
-  "releaseNotes": "## Staff planning\n- Open the yearly staff overview directly from the Staff planning menu, with a link to searchable Interested and Confirmed lists across all years.\n- Use a clearer staff form with contact search, a two-column layout, visible status choices and a sticky save bar.\n- Find existing staff and volunteers by name, email or phone and reuse their saved contact details.\n- Keep month selection as the default planning method, with no months preselected on new plans. Optionally enter exact tentative dates, including ranges across years.\n- Require explicit dates when confirming a plan so next year's plans do not accidentally move into the current year.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.45",
+  "version": "0.13.46",
+  "releaseNotes": "## Participants and families\n- Make participant import visible above the roster with a clear file chooser.\n- Give family and participant editing the compact booking-style layout, visible travel fields, and length-of-stay shortcuts.\n- Speed up conference-family saves by removing repeated room-capacity queries, while retaining capacity checks for every occupied night.\n\n## Email\n- Preserve the original CC recipients in an editable CC field when using Reply all.\n- Include CC recipients in delivery, saved drafts, and Sent history.\n\n## Weekly schedule\n- Show only the guests assigned to each room when a booking is split across rooms, including mobile and printed schedules.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.46",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.45/GuestBooking-source-0.13.45.zip",
-  "publishedAt": "2026-11-30T11:30:58.638Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.46/GuestBooking-source-0.13.46.zip",
+  "publishedAt": "2026-12-01T16:27:13.910Z"
 }
