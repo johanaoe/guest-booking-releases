@@ -1,8 +1,8 @@
 {
-  "version": "0.13.46",
-  "releaseNotes": "## Participants and families\n- Make participant import visible above the roster with a clear file chooser.\n- Give family and participant editing the compact booking-style layout, visible travel fields, and length-of-stay shortcuts.\n- Speed up conference-family saves by removing repeated room-capacity queries, while retaining capacity checks for every occupied night.\n\n## Email\n- Preserve the original CC recipients in an editable CC field when using Reply all.\n- Include CC recipients in delivery, saved drafts, and Sent history.\n\n## Weekly schedule\n- Show only the guests assigned to each room when a booking is split across rooms, including mobile and printed schedules.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.13.46",
+  "version": "0.14.0",
+  "releaseNotes": "## Conference participants and room assignments\n- Drag families and couples between rooms or back to Unassigned as one move, with capacity protection and day guests kept separate.\n- Show only the people assigned to each room in conference participant labels.\n- Use pink for a woman's room, blue for a man's room, and green for a shared couple/family room in monthly and weekly schedules.\n\n## Personal notes and allergies\n- Keep family members' notes and allergies separate, including when creating a new family.\n- Show personal notes and allergies visibly on weekly room cards, using each person's visit dates.\n\n## Weekly notes\n- Include notes from guest, family, staff, and conference bookings alongside individual guest notes.\n- Keep manual notes and their Add/Edit controls available.\n- Support desktop, mobile, and print, with links to edit the original booking or person and duplicate main-guest notes removed.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.0",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.13.46/GuestBooking-source-0.13.46.zip",
-  "publishedAt": "2026-12-03T06:56:20.579Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.0/GuestBooking-source-0.14.0.zip",
+  "publishedAt": "2026-12-03T07:02:19.990Z"
 }
