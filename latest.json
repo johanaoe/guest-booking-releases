@@ -1,8 +1,8 @@
 {
-  "version": "0.14.2",
-  "releaseNotes": "## Weekly overview\n- Use first names for guests in the Allergies row to save space.\n- Show personal guest notes only in the Notes row, removing them from stay cards and their tooltips.\n- Keep allergy details visible on stay cards.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.2",
+  "version": "0.14.3",
+  "releaseNotes": "## Value of Service\n- Choose USD or another currency for each VOS, with AED remaining the default.\n- Save currency choices independently for bookings and conference statements.\n- Use the selected currency in printed documents, PDFs, and email totals without converting amounts.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.3",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.2/GuestBooking-source-0.14.2.zip",
-  "publishedAt": "2026-12-04T07:52:07.711Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.3/GuestBooking-source-0.14.3.zip",
+  "publishedAt": "2026-12-04T13:55:43.666Z"
 }
