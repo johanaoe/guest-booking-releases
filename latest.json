@@ -1,8 +1,8 @@
 {
-  "version": "0.14.0",
-  "releaseNotes": "## Conference participants and room assignments\n- Drag families and couples between rooms or back to Unassigned as one move, with capacity protection and day guests kept separate.\n- Show only the people assigned to each room in conference participant labels.\n- Use pink for a woman's room, blue for a man's room, and green for a shared couple/family room in monthly and weekly schedules.\n\n## Personal notes and allergies\n- Keep family members' notes and allergies separate, including when creating a new family.\n- Show personal notes and allergies visibly on weekly room cards, using each person's visit dates.\n\n## Weekly notes\n- Include notes from guest, family, staff, and conference bookings alongside individual guest notes.\n- Keep manual notes and their Add/Edit controls available.\n- Support desktop, mobile, and print, with links to edit the original booking or person and duplicate main-guest notes removed.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.0",
+  "version": "0.14.1",
+  "releaseNotes": "## Weekly notes\n- Show guests' first names without room names in Weekly notes to save space.\n- Keep personal guest notes attached to the correct guest.\n\n## Conference notes\n- Show conference-wide notes only on the conference summary printout.\n- Stop conference notes from being copied into individual guests' notes, and keep personal edits separate from event notes.\n- Hide matching conference-note copies from Weekly guest cards and monthly guest tooltips while preserving distinct personal notes.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.1",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.0/GuestBooking-source-0.14.0.zip",
-  "publishedAt": "2026-12-03T07:08:51.980Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.1/GuestBooking-source-0.14.1.zip",
+  "publishedAt": "2026-12-04T07:17:51.554Z"
 }
