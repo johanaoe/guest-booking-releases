@@ -1,8 +1,8 @@
 {
-  "version": "0.14.1",
-  "releaseNotes": "## Weekly notes\n- Show guests' first names without room names in Weekly notes to save space.\n- Keep personal guest notes attached to the correct guest.\n\n## Conference notes\n- Show conference-wide notes only on the conference summary printout.\n- Stop conference notes from being copied into individual guests' notes, and keep personal edits separate from event notes.\n- Hide matching conference-note copies from Weekly guest cards and monthly guest tooltips while preserving distinct personal notes.\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.1",
+  "version": "0.14.2",
+  "releaseNotes": "## Weekly overview\n- Use first names for guests in the Allergies row to save space.\n- Show personal guest notes only in the Notes row, removing them from stay cards and their tooltips.\n- Keep allergy details visible on stay cards.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.2",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.1/GuestBooking-source-0.14.1.zip",
-  "publishedAt": "2026-12-04T07:23:05.666Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.2/GuestBooking-source-0.14.2.zip",
+  "publishedAt": "2026-12-04T07:49:30.144Z"
 }
