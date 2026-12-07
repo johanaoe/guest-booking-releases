@@ -1,8 +1,10 @@
 {
-  "version": "0.14.5",
-  "releaseNotes": "﻿## Email attachments\n- Compact attachment chips keep filenames, file sizes, and download icons visible while using less space.\n- Attachment counts remain visible, with chips wrapping to fit smaller screens.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.5",
+  "version": "0.14.6",
+  "releaseNotes": "## Email attachments\n- New emails and replies show attachments as compact chips with filenames, sizes, and a remove button.\n- Attachment chips wrap on smaller screens, and the file count stays visible.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.6",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.5/GuestBooking-source-0.14.5.zip",
-  "publishedAt": "2026-12-07T08:22:58.686Z"
+  "installerSha256": null,
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.6/GuestBooking-source-0.14.6.zip",
+  "sourceSha256": "401cd72900db8b8515e5eda407f2ec76af0289407b70dde744f16b4d21079acc",
+  "publishedAt": "2026-12-07T08:38:37Z"
 }
