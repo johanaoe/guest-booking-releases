@@ -1,8 +1,8 @@
 {
-  "version": "0.14.4",
-  "releaseNotes": "## Weekly overview\n- Show allergies only in the Allergies row, removing them from guest stay cards and their tooltips.\n- Prevent comma-separated allergy descriptions and multiline notes from appearing as guest names in fallback room labels.\n- Reduce spacing between guests' notes and allergy entries on desktop, mobile, and printed weekly sheets.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.4",
+  "version": "0.14.5",
+  "releaseNotes": "﻿## Email attachments\n- Compact attachment chips keep filenames, file sizes, and download icons visible while using less space.\n- Attachment counts remain visible, with chips wrapping to fit smaller screens.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.5",
   "installerDownloadUrl": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.4/GuestBooking-source-0.14.4.zip",
-  "publishedAt": "2026-12-05T05:49:27.797Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.5/GuestBooking-source-0.14.5.zip",
+  "publishedAt": "2026-12-07T08:20:19.952Z"
 }
