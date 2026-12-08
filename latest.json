@@ -1,10 +1,10 @@
 {
-  "version": "0.14.6",
-  "releaseNotes": "## Email attachments\n- New emails and replies show attachments as compact chips with filenames, sizes, and a remove button.\n- Attachment chips wrap on smaller screens, and the file count stays visible.\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.6",
+  "version": "0.14.7",
+  "releaseNotes": "## Conference costs and Value of Service\n- See conference totals, assigned costs, remaining costs, and a breakdown of accommodation, meals, fees, and extras at a glance.\n- Browse compact family and participant costs beside the VoS editor, and group selected participants into a family directly from the overview.\n- Preview and create VoS documents for the whole conference, each family, each participant, or a custom selection. Existing allocations are checked for overlap before a batch split is saved.\n- Download all saved VoS documents together as a ZIP of PDFs.\n- Show participant stay dates, included family members, accommodation nights, and total guest-nights more clearly. Document options are grouped in a collapsible section.\n\n## Reliability\n- Keep currency choices consistent between the server and browser to prevent a document loading warning.\n- Update saved VoS recipient details without creating an extra document.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.7",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.6/GuestBooking-source-0.14.6.zip",
-  "sourceSha256": "401cd72900db8b8515e5eda407f2ec76af0289407b70dde744f16b4d21079acc",
-  "publishedAt": "2026-12-07T08:38:37Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.7/GuestBooking-source-0.14.7.zip",
+  "sourceSha256": "8d1e56586790814c9a41990c9c6aa1c6a7d6dda20c3d68324cade759a5cd48ff",
+  "publishedAt": "2026-12-08T09:50:54Z"
 }
