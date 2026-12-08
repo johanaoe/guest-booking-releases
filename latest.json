@@ -1,10 +1,10 @@
 {
-  "version": "0.14.7",
-  "releaseNotes": "## Conference costs and Value of Service\n- See conference totals, assigned costs, remaining costs, and a breakdown of accommodation, meals, fees, and extras at a glance.\n- Browse compact family and participant costs beside the VoS editor, and group selected participants into a family directly from the overview.\n- Preview and create VoS documents for the whole conference, each family, each participant, or a custom selection. Existing allocations are checked for overlap before a batch split is saved.\n- Download all saved VoS documents together as a ZIP of PDFs.\n- Show participant stay dates, included family members, accommodation nights, and total guest-nights more clearly. Document options are grouped in a collapsible section.\n\n## Reliability\n- Keep currency choices consistent between the server and browser to prevent a document loading warning.\n- Update saved VoS recipient details without creating an extra document.\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.7",
+  "version": "0.14.8",
+  "releaseNotes": "## Conference cost sheet\n- Calculate conference costs in a spreadsheet-style attendance grid, with dates and services across the top and one participant per row.\n- Untick individual services to remove their charges, and tick again to restore them. Adjustments save automatically and remain in place when reopening the sheet or changing rates.\n- See rates, service quantities, family subtotals, and separate conference-organiser and personal costs.\n- Keep all named and additional day guests together in one combined total row.\n\n## Value of Service\n- Generate the organiser's VoS and separate personal VoS documents per family or participant from the adjusted cost sheet.\n- Open document previews only when requested, and download saved documents together as PDFs in a ZIP.\n- Keep saved VoS totals and accommodation-night counts consistent with the adjusted charges.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.8",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.7/GuestBooking-source-0.14.7.zip",
-  "sourceSha256": "8d1e56586790814c9a41990c9c6aa1c6a7d6dda20c3d68324cade759a5cd48ff",
-  "publishedAt": "2026-12-08T09:50:54Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.8/GuestBooking-source-0.14.8.zip",
+  "sourceSha256": "183d9816592c66cbf9771b0015d4c594fea78de3a6c41a264494020893dbaba7",
+  "publishedAt": "2026-12-08T11:34:31Z"
 }
