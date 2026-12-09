@@ -1,10 +1,10 @@
 {
-  "version": "0.14.9",
-  "releaseNotes": "## Meal planner\n- Save reusable cook names and drag them onto meals or copy them between meals.\n- Select a cook and tap Assign on phones; names remain available across weeks.\n\n## Conference Value of Service\n- Print or email one total per family, couple or single, without service itemization.\n- Download one combined PDF or separate PDFs, with an email preview before sending.\n- Simplify payer labels on the cost sheet.\n\n## Calendars\n- Keep conference colors for grouped families and couples during event days in monthly and weekly views.\n\n## Inbox and forms\n- Show a paperclip for emails with attachments, excluding embedded signature images.\n- Improve inbox contact names and refresh them after contact changes.\n- Show clear validation feedback when required form fields prevent saving.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.9",
+  "version": "0.14.10",
+  "releaseNotes": "## Conference room assignments\n- Dragging moves only the selected participant, keeping family members in their own rooms.\n- Move an individual into an available single room without moving their family.\n- Schedule mid-stay room changes from the room roster or participant editor.\n- Follow dated room assignments in weekly and monthly calendars and bed-capacity checks.\n\n## Conference cost sheet and VOS\n- Show one full cost total instead of conference/personal cost columns and summaries.\n- Default selected VOS previews to all selected costs.\n- Gather Print all, combined downloads and combined email attachments into a compact names-and-costs summary with a grand total.\n- Remove repeated individual names and unexplained payer shading.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.10",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.9/GuestBooking-source-0.14.9.zip",
-  "sourceSha256": "c5f93d19d7e715d340d6112f72c360e0629caa2603da106633cd30190e5e94f2",
-  "publishedAt": "2026-12-09T09:32:39Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.10/GuestBooking-source-0.14.10.zip",
+  "sourceSha256": "e8d512951fed2a0930fabb8f47ce93bb66cbd1a21506d92f96c37802a812f577",
+  "publishedAt": "2026-12-09T11:07:35Z"
 }
