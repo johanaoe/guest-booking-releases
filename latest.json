@@ -1,10 +1,10 @@
 {
-  "version": "0.14.11",
-  "releaseNotes": "## Meal planner\n- Edit notes directly in the plan, with automatic saving when leaving the field or pressing Enter.\n- Start with a fresh saved cook list, with individual delete buttons and a Clear saved cooks option.\n- Keep the saved cook list limited to names explicitly added, while preserving existing meal assignments.\n\n## Rooms and calendars\n- Close and reopen guest rooms for selected dates, with closure indicators in monthly and weekly views and printed schedules.\n- Prevent reservations during closed periods and show shared room availability more clearly.\n- Reserve the previous night automatically for arrivals before 06:00, with a manual override for bookings and overnight participants.\n- Improve room occupancy and conference family displays across room changes and early arrivals.\n\n## Conference VOS\n- Print a compact family, couple and single guest cost summary directly from the browser.\n- Generate PDF downloads and email attachments on demand.\n- Pre-fill combined breakdown emails with the organizer's details and allow edited or multiple recipient addresses.\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.11",
+  "version": "0.14.12",
+  "releaseNotes": "## Meal planner\n- Move cook list management into an Edit cooks button beside Print, keeping the meal plan at the top.\n- Choose saved cooks from meal-by-meal dropdowns using + Cook.\n- Preserve existing assignments and saved cook add, delete and clear controls.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.12",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.11/GuestBooking-source-0.14.11.zip",
-  "sourceSha256": "4a0ceac5dc4b75a8b53d5459b0529cd3fa1daa5ad09a6a2adc6902adb2f9ddfb",
-  "publishedAt": "2026-12-09T16:30:00Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.12/GuestBooking-source-0.14.12.zip",
+  "sourceSha256": "5f0b5e74fb0bd145088b0f11a149b111071726af404fe222d047617b859c436b",
+  "publishedAt": "2026-12-10T05:06:13Z"
 }
