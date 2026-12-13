@@ -1,10 +1,10 @@
 {
-  "version": "0.14.12",
-  "releaseNotes": "## Meal planner\n- Move cook list management into an Edit cooks button beside Print, keeping the meal plan at the top.\n- Choose saved cooks from meal-by-meal dropdowns using + Cook.\n- Preserve existing assignments and saved cook add, delete and clear controls.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.12",
+  "version": "0.14.13",
+  "releaseNotes": "## Email and contacts\n- Use saved quick replies when composing a new email, with formatting and booking-form text.\n- Add a sender's email to an individual family member, including members without contact details.\n- Find clear Add/Edit email and contact details options beside family members in Contacts.\n- Delete a linked inquiry from the email view after confirming; the email is kept.\n\n## Rooms and conferences\n- Use a move date and new room for mid-stay room changes, with availability checks and room history.\n- Choose the affected participant or room group while preserving other guests and later scheduled moves.\n- Navigate from VOS to the conference overview, event details, participants, or event list.\n- Show individual conference guests and their personal travel dates in room availability.\n- Improve booking contact autofill and retain primary guest ages and edited dietary details.\n\n## Calendars, meals, and settings\n- Configure overnight cutoffs, meal travel buffers, and default meal times together in Settings → Time cutoffs.\n- Apply consistent early-arrival reservations and early-departure sleeping-night displays.\n- Respect configured meal times and zero-minute travel buffers in meal counts and VOS calculations.\n- Improve Home Assistant arrival/departure details for conference participants and families.\n- Refresh installation documentation and keep development seed data separate from live data.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.13",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.12/GuestBooking-source-0.14.12.zip",
-  "sourceSha256": "5f0b5e74fb0bd145088b0f11a149b111071726af404fe222d047617b859c436b",
-  "publishedAt": "2026-12-10T05:06:13Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.13/GuestBooking-source-0.14.13.zip",
+  "sourceSha256": "bf4273f887b11e211a007a109e98aac2a131ff9f021f96c185cbf5cda9c62015",
+  "publishedAt": "2026-12-13T07:22:56Z"
 }
