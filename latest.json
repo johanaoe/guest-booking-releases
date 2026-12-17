@@ -1,10 +1,10 @@
 {
-  "version": "0.14.14",
-  "releaseNotes": "## Email and stays\n- Link one email conversation to multiple personal inquiries or bookings without replacing existing links.\n- View, edit, and unlink each linked stay independently while keeping the email and booking records.\n- Show linked email messages in each associated booking's email history.\n\n## Conference rooms\n- Release assigned conference rooms after the last participant checks out, allowing personal inquiries to be confirmed during the remaining conference dates.\n- Keep unassigned conference rooms reserved and align calendar occupancy with participant stay dates.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.14",
+  "version": "0.14.15",
+  "releaseNotes": "# Guest Booking 0.14.15\n\n## Guest inbox and contacts\n- Create additional inquiries and bookings from the same email thread, and cancel linked bookings while keeping their records and email.\n- Review and edit a new contact's details before saving from the inbox, with clear confirmation after saving or matching an existing contact.\n- Keep linked stay summaries concise and select the newly saved stay.\n\n## Families and rooms\n- Show family details with an explicit Edit family action.\n- Select a named guest coming on the trip when the booking contact is not staying and the main guest is empty.\n- Simplify room history to show assigned rooms and dates.\n- Release assigned conference rooms after their overnight guests leave, including early departures, and allow later personal stays without blocking conference edits.\n\n## Value of Service\n- Show the guest name consistently on screen and in PDFs, and hide repeated charge attribution when it adds no information.\n\n## Staff planning\n- Spell out Confirmed and Interested in the month cards.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.15",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.14/GuestBooking-source-0.14.14.zip",
-  "sourceSha256": "be8a8cb029dd224ae9563a10ef98d5e02d4b725f122021e5878e6de6177635da",
-  "publishedAt": "2026-12-14T15:48:58Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.15/GuestBooking-source-0.14.15.zip",
+  "sourceSha256": "705baebcdecaecce7d24f85b1d40c7bdc1575270ebb6bd42bc034a101007a0a8",
+  "publishedAt": "2026-12-17T07:15:39Z"
 }
