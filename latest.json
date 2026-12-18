@@ -1,10 +1,10 @@
 {
-  "version": "0.14.16",
-  "releaseNotes": "# Guest Booking 0.14.16\n\n## Email files\n- Compact file rows keep the Email files settings screen easy to scan, with editing, replacement, deletion, and upload controls collapsed until needed.\n- Move files up or down to set their order in the Standard files and Conference files email menus. Changes save automatically.\n- Keep file ordering reliable when existing files share the same sort position, and refresh attachment menus after changes.\n\n## Room availability\n- Exclude meeting and conference rooms from normal overnight booking availability. Guest and staff rooms remain available as appropriate; group meeting-room booking is unchanged.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.16",
+  "version": "0.14.17",
+  "releaseNotes": "# Guest Booking 0.14.17\n\n## Guest Inbox\n- Keep different conversation subjects separate when emails reuse reply references from an older conversation, preventing unrelated historical messages from appearing in a thread.\n- Preserve genuine reply chains and discussions involving multiple senders. Matching subjects alone never combine unrelated emails.\n- Apply the same thread membership rules to individual messages, inbox batch lookups, and reply indicators.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.17",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.16/GuestBooking-source-0.14.16.zip",
-  "sourceSha256": "3e7b340a8e87eb25a28266e77a7de4cf87c7b46234477f899ba1e8a4cfb6d4f0",
-  "publishedAt": "2026-12-18T07:12:21Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.17/GuestBooking-source-0.14.17.zip",
+  "sourceSha256": "3dd7bd35e13bf3eb8f1e173298cfead419791a17e19058eaf39deba8c6be6b7e",
+  "publishedAt": "2026-12-18T08:45:59Z"
 }
