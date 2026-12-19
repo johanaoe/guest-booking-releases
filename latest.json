@@ -1,10 +1,10 @@
 {
-  "version": "0.14.17",
-  "releaseNotes": "# Guest Booking 0.14.17\n\n## Guest Inbox\n- Keep different conversation subjects separate when emails reuse reply references from an older conversation, preventing unrelated historical messages from appearing in a thread.\n- Preserve genuine reply chains and discussions involving multiple senders. Matching subjects alone never combine unrelated emails.\n- Apply the same thread membership rules to individual messages, inbox batch lookups, and reply indicators.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.17",
+  "version": "0.14.18",
+  "releaseNotes": "## Daily arrivals\n- Added email context directly to each arrival card, covering visit purpose, preferences, promises and outstanding questions without repeating existing arrival details.\n- Prepare upcoming arrivals in the background from the previous evening and refresh when conversations change.\n- Reuse saved summaries, retry local AI failures automatically and respect Guest Inbox access permissions.\n\nThe booking server and local Ollama must remain running for overnight preparation.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.18",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.17/GuestBooking-source-0.14.17.zip",
-  "sourceSha256": "3dd7bd35e13bf3eb8f1e173298cfead419791a17e19058eaf39deba8c6be6b7e",
-  "publishedAt": "2026-12-18T08:45:59Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.18/GuestBooking-source-0.14.18.zip",
+  "sourceSha256": "894b5bf87e34ee20522e1cbb154c090cecb07c2545a3acc965b71fcdc59826ec",
+  "publishedAt": "2026-12-19T07:50:04Z"
 }
