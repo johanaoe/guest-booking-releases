@@ -1,10 +1,10 @@
 {
-  "version": "0.14.18",
-  "releaseNotes": "## Daily arrivals\n- Added email context directly to each arrival card, covering visit purpose, preferences, promises and outstanding questions without repeating existing arrival details.\n- Prepare upcoming arrivals in the background from the previous evening and refresh when conversations change.\n- Reuse saved summaries, retry local AI failures automatically and respect Guest Inbox access permissions.\n\nThe booking server and local Ollama must remain running for overnight preparation.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.18",
+  "version": "0.14.19",
+  "releaseNotes": "## Conference families\n- Show saved families under clear headings in Participants, with links to edit the family. Each person still moves between rooms independently.\n- Keep additional guest rows compact, with contact, travel, meal, allergy and note controls inside one collapsed Details section.\n- Show useful travel, meal and allergy indicators, preserve saved values and reveal fields needing correction.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.19",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.18/GuestBooking-source-0.14.18.zip",
-  "sourceSha256": "894b5bf87e34ee20522e1cbb154c090cecb07c2545a3acc965b71fcdc59826ec",
-  "publishedAt": "2026-12-19T07:50:04Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.19/GuestBooking-source-0.14.19.zip",
+  "sourceSha256": "9ef1ef82f1244089dccc5ef16fe8819bdd524236cdd5fe25e707a09c68eb18a3",
+  "publishedAt": "2026-12-20T15:23:58Z"
 }
