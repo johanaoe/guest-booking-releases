@@ -1,10 +1,10 @@
 {
-  "version": "0.14.19",
-  "releaseNotes": "## Conference families\n- Show saved families under clear headings in Participants, with links to edit the family. Each person still moves between rooms independently.\n- Keep additional guest rows compact, with contact, travel, meal, allergy and note controls inside one collapsed Details section.\n- Show useful travel, meal and allergy indicators, preserve saved values and reveal fields needing correction.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.19",
+  "version": "0.14.20",
+  "releaseNotes": "## Forms\n- Highlight missing or invalid fields in red after a blocked save, while keeping the warning at the top.\n- Mark collapsed sections containing invalid fields and clear field highlighting as values are corrected.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.20",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.19/GuestBooking-source-0.14.19.zip",
-  "sourceSha256": "9ef1ef82f1244089dccc5ef16fe8819bdd524236cdd5fe25e707a09c68eb18a3",
-  "publishedAt": "2026-12-20T15:23:58Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.20/GuestBooking-source-0.14.20.zip",
+  "sourceSha256": "c72b4015ddb16db6c8cffb51a0823029b8c1ce6ca6e05278b5a71a876b43a549",
+  "publishedAt": "2026-12-23T06:26:32Z"
 }
