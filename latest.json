@@ -1,10 +1,10 @@
 {
-  "version": "0.14.22",
-  "releaseNotes": "## Guest Inbox\n- Show progress and results when refreshing folders from the connected mail server.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.22",
+  "version": "0.14.23",
+  "releaseNotes": "## Guest Inbox\n- Include conference bookings when inserting stay confirmations and add an editable Stay confirmation reply snippet.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.23",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.22/GuestBooking-source-0.14.22.zip",
-  "sourceSha256": "2c8fdc26b3ed4b4dfe310f42098072a37e965fb15a6edae5bf7ffbffd66ad372",
-  "publishedAt": "2026-12-26T08:32:52Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.23/GuestBooking-source-0.14.23.zip",
+  "sourceSha256": "aaa2e37a6ab507e0dc4c1a124ce1b4ad717040fa9cef69a5b3058feb9c15d012",
+  "publishedAt": "2026-12-26T12:56:22Z"
 }
