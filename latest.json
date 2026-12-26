@@ -1,10 +1,10 @@
 {
-  "version": "0.14.23",
-  "releaseNotes": "## Guest Inbox\n- Include conference bookings when inserting stay confirmations and add an editable Stay confirmation reply snippet.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.23",
+  "version": "0.14.24",
+  "releaseNotes": "## Booking and daily planning\n- Improved daily schedule details and booking overlap handling.\n- Refined booking request and conference cost workflows.\n\n## Conference costs\n- Added optional breakfast and dinner charges outside conference event days, with per-guest pricing.\n\n## Guest inbox\n- Improved folder moves, folder navigation, mail account settings, and reply snippet editing.\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.24",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.23/GuestBooking-source-0.14.23.zip",
-  "sourceSha256": "aaa2e37a6ab507e0dc4c1a124ce1b4ad717040fa9cef69a5b3058feb9c15d012",
-  "publishedAt": "2026-12-26T12:56:22Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.24/GuestBooking-source-0.14.24.zip",
+  "sourceSha256": "57f63c5522ea752328a5d62062e171e8d56af3fd89b2350c61ff3ea4e1883e90",
+  "publishedAt": "2026-12-26T14:04:39Z"
 }
