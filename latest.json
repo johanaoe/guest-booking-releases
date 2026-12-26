@@ -1,10 +1,10 @@
 {
-  "version": "0.14.21",
-  "releaseNotes": "## Guest Inbox\n- Added a folder refresh action that reloads the folder list from the connected mail server.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.21",
+  "version": "0.14.22",
+  "releaseNotes": "## Guest Inbox\n- Show progress and results when refreshing folders from the connected mail server.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.22",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.21/GuestBooking-source-0.14.21.zip",
-  "sourceSha256": "d7a0ceb854a1cd0725bfa4f663d31bc64e8a6cefd9943abd21deeb019244838c",
-  "publishedAt": "2026-12-26T08:14:15Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.22/GuestBooking-source-0.14.22.zip",
+  "sourceSha256": "2c8fdc26b3ed4b4dfe310f42098072a37e965fb15a6edae5bf7ffbffd66ad372",
+  "publishedAt": "2026-12-26T08:32:52Z"
 }
