@@ -1,10 +1,10 @@
 {
-  "version": "0.14.25",
-  "releaseNotes": "Guest Inbox\n- Folder moves now place folders by their displayed name under the selected parent.\n- Show all IMAP folders in the sidebar and remove the hide-folder controls.\n- Trash actions from a message move only that email, not the full conversation.\n\nMonthly calendar\n- Show longer stays above shorter bookings in each day cell.\n\nBookings\n- Keep the remove control available for unsaved family rows during trip attendance editing.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.25",
+  "version": "0.14.26",
+  "releaseNotes": "Guest Inbox\n- Keep non-selectable IMAP folders in the sidebar tree and refresh server folders on open, periodically, and when returning to the tab.\n\nQuickBooks settings\n- Initialize mapping state from current data without state-setting effects.\n- Keep QWC downloads on normal browser navigation with the correct app origin.\n\nGuest Inbox navigation\n- Reset the mobile folder panel when the active folder changes.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.26",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.25/GuestBooking-source-0.14.25.zip",
-  "sourceSha256": "650517e7293a017509a0c0247783d5e9d03ffe0220e113f39a80a2eaa9d9cb95",
-  "publishedAt": "2027-01-01T16:40:22Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.26/GuestBooking-source-0.14.26.zip",
+  "sourceSha256": "d7b257a0ba31f67e6ef3a01848abd5372b3e8eced9aade992de3428530eeb5d2",
+  "publishedAt": "2027-01-01T16:59:36Z"
 }
