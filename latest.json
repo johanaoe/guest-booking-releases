@@ -1,10 +1,10 @@
 {
-  "version": "0.14.24",
-  "releaseNotes": "## Booking and daily planning\n- Improved daily schedule details and booking overlap handling.\n- Refined booking request and conference cost workflows.\n\n## Conference costs\n- Added optional breakfast and dinner charges outside conference event days, with per-guest pricing.\n\n## Guest inbox\n- Improved folder moves, folder navigation, mail account settings, and reply snippet editing.\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.24",
+  "version": "0.14.25",
+  "releaseNotes": "Guest Inbox\n- Folder moves now place folders by their displayed name under the selected parent.\n- Show all IMAP folders in the sidebar and remove the hide-folder controls.\n- Trash actions from a message move only that email, not the full conversation.\n\nMonthly calendar\n- Show longer stays above shorter bookings in each day cell.\n\nBookings\n- Keep the remove control available for unsaved family rows during trip attendance editing.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.25",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.24/GuestBooking-source-0.14.24.zip",
-  "sourceSha256": "57f63c5522ea752328a5d62062e171e8d56af3fd89b2350c61ff3ea4e1883e90",
-  "publishedAt": "2026-12-26T14:04:39Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.25/GuestBooking-source-0.14.25.zip",
+  "sourceSha256": "650517e7293a017509a0c0247783d5e9d03ffe0220e113f39a80a2eaa9d9cb95",
+  "publishedAt": "2027-01-01T16:40:22Z"
 }
