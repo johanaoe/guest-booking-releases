@@ -1,10 +1,10 @@
 {
-  "version": "0.14.26",
-  "releaseNotes": "Guest Inbox\n- Keep non-selectable IMAP folders in the sidebar tree and refresh server folders on open, periodically, and when returning to the tab.\n\nQuickBooks settings\n- Initialize mapping state from current data without state-setting effects.\n- Keep QWC downloads on normal browser navigation with the correct app origin.\n\nGuest Inbox navigation\n- Reset the mobile folder panel when the active folder changes.\r\n",
-  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.26",
+  "version": "0.14.27",
+  "releaseNotes": "Guest Inbox\n- Make the IMAP server the source of truth for folders and sync every selectable server folder.\n- Keep message identity stable across UIDVALIDITY changes so booking links and attachments stay attached.\n- Sync read and flagged states from IMAP, and send mailbox changes to the server with failures reported.\n- Improve folder refresh, overlapping job handling, and recovery after interrupted syncs.\r\n",
+  "releaseUrl": "https://github.com/johanaoe/guest-booking-releases/releases/tag/v0.14.27",
   "installerDownloadUrl": null,
   "installerSha256": null,
-  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.26/GuestBooking-source-0.14.26.zip",
-  "sourceSha256": "d7b257a0ba31f67e6ef3a01848abd5372b3e8eced9aade992de3428530eeb5d2",
-  "publishedAt": "2027-01-01T16:59:36Z"
+  "sourceDownloadUrl": "https://github.com/johanaoe/guest-booking-releases/releases/download/v0.14.27/GuestBooking-source-0.14.27.zip",
+  "sourceSha256": "6303bc7233208bb1c4fdd53dcf0b78d2f3a021642a7102029966afdcd4164520",
+  "publishedAt": "2027-01-02T15:29:44Z"
 }
